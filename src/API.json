@@ -1,0 +1,61 @@
+{
+  "brand": "Rolex",
+  "currency": "USD",
+  "watches": [
+    {
+      "id": 1,
+      "model": "Submariner Date",
+      "price": 9100,
+      "collection": "Submariner",
+      "caseSize": "41mm",
+      "movement": "Automatic",
+      "rating": 4.8,
+      "stock": 10,
+      "image": "https://images.unsplash.com/photo-1547996160-81dfa63595aa"
+    },
+    {
+      "id": 2,
+      "model": "Daytona",
+      "price": 14500,
+      "collection": "Daytona",
+      "caseSize": "40mm",
+      "movement": "Chronograph",
+      "rating": 4.9,
+      "stock": 6,
+      "image": "https://images.unsplash.com/photo-1518544889284-6c0e7f04a7b6"
+    },
+    {
+      "id": 3,
+      "model": "Datejust 41",
+      "price": 8800,
+      "collection": "Datejust",
+      "caseSize": "41mm",
+      "movement": "Automatic",
+      "rating": 4.7,
+      "stock": 15,
+      "image": "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3"
+    },
+    {
+      "id": 4,
+      "model": "GMT-Master II",
+      "price": 10800,
+      "collection": "GMT-Master",
+      "caseSize": "40mm",
+      "movement": "Automatic",
+      "rating": 4.8,
+      "stock": 8,
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30"
+    },
+    {
+      "id": 5,
+      "model": "Explorer",
+      "price": 7250,
+      "collection": "Explorer",
+      "caseSize": "36mm",
+      "movement": "Automatic",
+      "rating": 4.6,
+      "stock": 12,
+      "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93"
+    }
+  ]
+}
